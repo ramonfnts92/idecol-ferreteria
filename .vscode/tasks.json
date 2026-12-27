@@ -1,0 +1,11 @@
+{
+  "version": "2.0.0",
+  "tasks": [{
+    "label": "IDECOL - Vista previa",
+    "type": "process",
+    "command": "python",
+    "args": ["${workspaceFolder}/scripts/vista.py"],
+    "problemMatcher": [],
+    "group": {"kind": "build", "isDefault": true}
+  }]
+}

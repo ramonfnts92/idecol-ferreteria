@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="es-CL"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IDECOL Ferretería | Materiales de construcción</title>
+<link rel="stylesheet" href="recursos/css/estilo.css">
+<body>
+<svg style="display:none"><symbol id="cart" viewBox="0 0 24 24"><path d="M1 3h3l4 13h12l3-10H5"/><circle cx="9" cy="20" r="1"/><circle cx="19" cy="20" r="1"/></symbol></svg>
+<header><div class="bar">
+<a class="brand" href="#inicio"><img src="recursos/imagenes/logo.png" alt="IDECOL Ferretería"></a>
+<label><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="8"/><path d="m16 16 6 6"/></svg><input type="search" id="search" placeholder="Buscar materiales" aria-label="Buscar materiales"></label>
+<button id="wa">
+    <svg viewBox="0 0 24 24">
+        <path d="M6 2h9l5 5v15H6z"/>
+        <path d="M14 2v6h6"/>
+        <path d="M9 12h8"/>
+        <path d="M9 16h8"/>
+    </svg>
+    COTIZAR
+</button>
+<button id="basket"><svg><use href="#cart"/></svg>Carrito <b id="count">0</b></button></div>
+<nav aria-label="Principal">
+  <a href="#inicio">Inicio</a>
+  <a href="#catalogo">Catálogo</a>
+  <a href="#contacto">Contacto</a>
+  <a href="#ayuda">Ayuda</a>
+  <a href="#servicios">Servicios</a>
+</nav>
+</header>
+<main>
+  <section id="inicio">
+    <h1>Materiales<br>para tu obra</h1>
+    <a class="orange" id="all" href="#catalogo">Ver catálogo &nbsp; →</a>
+  </section>
+
+  <section class="wrap" id="catalogo">
+    <div class="title"><h2>Catálogo</h2><button id="more">Ver todo →</button></div>
+    <div id="filtros" aria-label="Categorías" role="group"></div>
+    <div id="grid"></div>
+    <p class="note">Imágenes referenciales · Precios y disponibilidad por confirmar</p>
+  </section>
+
+  <section class="wrap" id="contacto" hidden>
+    <h2>Contacto</h2>
+    <div class="cards">
+      <article>
+        <h3>WhatsApp</h3>
+        <p>Escríbenos al +56 9 9344 7864 para consultar precios, medidas o disponibilidad.</p>
+        <a class="orange" href="https://wa.me/56993447864" target="_blank" rel="noopener noreferrer">Abrir WhatsApp ↗</a>
+      </article>
+      <article>
+        <h3>¿Ya tienes una lista?</h3>
+        <p>Agrega los productos al carrito y revisa las cantidades antes de enviar tu consulta.</p>
+        <button class="orange" onclick="basket()">Revisar carrito</button>
+      </article>
+    </div>
+  </section>
+
+  <section class="wrap" id="ayuda" hidden>
+    <h2>Ayuda</h2>
+    <details open>
+      <summary>¿Cómo solicito una cotización?</summary>
+      <p>Elige la medida en el catálogo y agrega el producto al carrito. Ajusta la cantidad, prepara la cotización y revisa el mensaje. Elige WhatsApp o correo electrónico y confirma el envío en la aplicación que se abra.</p>
+    </details>
+    <details>
+      <summary>¿Cómo indico la cantidad de clavos?</summary>
+      <p>Selecciona el largo en pulgadas y escribe los kilos en el carrito. Si necesitas varios largos, agrega cada medida por separado.</p>
+    </details>
+    <details>
+      <summary>¿Qué significan las medidas de los discos?</summary>
+      <p>La primera cifra indica el diámetro en pulgadas y la segunda el espesor en milímetros. Hay opciones para acero al carbono y acero inoxidable.</p>
+    </details>
+    <details>
+      <summary>¿Puedo pagar en la página?</summary>
+      <p>Por ahora solo puedes solicitar una cotización. La solicitud no genera ningún cobro.</p>
+    </details>
+    <p>¿Tienes otra duda? <a href="#contacto">Contáctanos →</a></p>
+  </section>
+
+  <section class="wrap" id="servicios" hidden>
+    <h2>Servicios</h2>
+    <div class="cards">
+      <article>
+        <h3>Cotización de materiales</h3>
+        <p>Prepara una lista con las medidas y cantidades que necesitas para tu obra.</p>
+        <a class="orange" href="#catalogo">Elegir materiales →</a>
+      </article>
+      <article>
+        <h3>Consulta de disponibilidad</h3>
+        <p>Indícanos el producto, la medida y la cantidad para consultar existencias por WhatsApp.</p>
+        <a class="orange" href="#contacto">Consultar disponibilidad</a>
+      </article>
+      <article>
+        <h3>Consulta de despacho</h3>
+        <p>Cuéntanos qué materiales necesitas y en qué comuna estás para consultar cobertura, costo y plazo.</p>
+        <a class="orange" href="https://wa.me/56993447864?text=Hola%20IDECOL%2C%20quisiera%20consultar%20por%20despacho%20a%20" target="_blank" rel="noopener noreferrer">Consultar despacho ↗</a>
+      </article>
+    </div>
+  </section>
+</main>
+<footer><span>Solicita tu cotización · Sin pagos en línea</span></footer>
+<dialog aria-label="Pedido"><button class="close" aria-label="Cerrar">×</button><div id="panel"></div></dialog>
+<script src="recursos/js/tienda.js"></script></body></html>
+
+
+
+
